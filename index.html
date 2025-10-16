@@ -1,144 +1,150 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre mi</title>
+    <title>Sobre Mí - Mikell Sevilla</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Presentación Personal</h1>
-    <h2>¿Quién soy?</h2>
-  <p>Mi nombre es Mikell Sevilla. Soy estudiante del programa de Mantenimiento de Redes de Telecomunicaciones, una persona responsable, con buena actitud y con muchas ganas de seguir aprendiendo en el mundo de la tecnología. Me gusta resolver problemas, trabajar en equipo y aprender cosas nuevas cada día.</p>
+    <!--Header-->
+    <header>
+        <h1 id="volver-inicio">Mikell Sevilla</h1>
+        <h2>Estudiante de Mantenimiento de Redes de Telecomunicaciones</h2>
+    </header>
 
-    <h3>Introducción</h3>
-    <p>Mi nombre es Mikell Sevilla. Actualmente estudio Mantenimiento de Redes de Telecomunicaciones. Me considero una persona amable, comprometida y curiosa por el conocimiento. Me apasiona la tecnología porque siempre ofrece oportunidades para innovar y mejorar los sistemas de comunicación. Aspiro a seguir creciendo profesionalmente y aportar mis conocimientos en el ámbito técnico y tecnológico.</p>
-      
-    <center>
-        <img width="230px" src="./img/mikell.png" alt="mi foto">
-    </center>
-    
+    <!--Nav-->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#redes">Redes</a>
+        <a href="#pasatiempos">Pasatiempos</a>
+        <a href="#temas">Temas Favoritos</a>
+    </nav>
 
-    <h3>Redes sociales</h3>
-    
-    <ul>
-        <li><a target="_blank" href="https://www.instagram.com/mikell_sevilla?igsh=MXdvNHo3Nndva2F6Yw%3D%3D&utm_source=qr">Instagram</a></li>
-        <li><a target="_blank" href="https://www.facebook.com/share/176dFUYXqE/?mibextid=wwXIfr">Facebook</a></li>
-        <ul>
-            <h3>Mis pasatiempos</h3>
+    <!-- Contenido principal -->
+    <main>
+        <div class="contenedor">
+            <h3 id="inicio">Sobre Mí</h3>
+            <p>Hola, soy <strong>Mikell Sevilla</strong>, un estudiante apasionado por la tecnología, 
+                las telecomunicaciones y el aprendizaje constante. Me gusta enfrentar nuevos retos, 
+                mejorar mis habilidades y encontrar soluciones prácticas a los problemas del mundo digital.
+                Considero que la disciplina y la curiosidad son las bases del crecimiento personal y profesional.</p>
+
+            <h3>Mi visión profesional</h3>
+            <p>Mi meta es desarrollarme en el campo de las redes de telecomunicaciones, 
+                contribuyendo a la conectividad y al avance tecnológico. 
+                Creo que la comunicación y la innovación son las herramientas que mueven al mundo moderno.</p>
+
+            <img class="mikell" src="./img/mikell.png" alt="Mikell Sevilla">
+        </div>
+
+        <!-- Redes sociales -->
+        <div class="contenedor">
+            <h3 id="redes">Mis Redes Sociales</h3>
+            <div class="redes">
+                <a target="_blank" href="https://www.instagram.com/mikell_sevilla?igsh=MXdvNHo3Nndva2F6Yw%3D%3D&utm_source=qr">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                </a>
+                <a target="_blank" href="https://www.facebook.com/share/176dFUYXqE/?mibextid=wwXIfr">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook">
+                </a>
+            </div>
+        </div>
+
+        <!-- Pasatiempos -->
+        <div class="contenedor">
+            <h3 id="pasatiempos">Mis Pasatiempos</h3>
             <ul type="square">
-                <li>Explorar temas de redes y tecnología</li>
+                <li>Explorar nuevas tecnologías</li>
                 <li>Escuchar música</li>
-                <li>Compartir con mi familia y amigos</li>
+                <li>Hacer ejercicio</li>
+                <li>Jugar videojuegos</li>
             </ul>
-        </ul>
+        </div>
 
-        <h3>Tareas pendientes</h3>
-        <ol>
-            <li>Organizar mis materiales de estudio</li>
-            <li>Avanzar en proyectos de redes y telecomunicaciones</li>
-            <li>Completar mis actividades académicas</li>
-        </ol>
+        <!-- Temas favoritos -->
+        <div class="contenedor">
+            <h3 id="temas">Mis Temas Favoritos</h3>
+            <ol>
+                <li>Telecomunicaciones y redes</li>
+                <li>Desarrollo web</li>
+                <li>Tecnología e innovación</li>
+                <li>Deporte y bienestar</li>
+            </ol>
 
-        <h3>Horarios de la Semana</h3>
+            <table border="6">
+                <thead>
+                    <tr>
+                        <th>Tema</th>
+                        <th>Descripción</th>
+                        <th>Icono</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>📡 Redes</td>
+                        <td>Me apasiona aprender sobre la estructura y mantenimiento de redes de comunicación.</td>
+                        <td>🌐</td>
+                    </tr>
+                    <tr>
+                        <td>💻 Tecnología</td>
+                        <td>Disfruto entender cómo funciona la tecnología y cómo aplicarla en la vida real.</td>
+                        <td>⚙️</td>
+                    </tr>
+                    <tr>
+                        <td>🎧 Música</td>
+                        <td>La música me motiva y me ayuda a mantener la concentración y creatividad.</td>
+                        <td>🎶</td>
+                    </tr>
+                    <tr>
+                        <td>🏋️‍♂️ Ejercicio</td>
+                        <td>Me gusta mantenerme activo y saludable mediante la actividad física.</td>
+                        <td>💪</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
 
-        <table border="7">
-            <thead>
-                <tr><th>Día</th> <th>Destino</th> <th>Motivo del Recorrido</th></tr>
-            </thead>
-
-            <tbody>
-                <tr><td>Lunes</td> <td>Institución</td> <td>Asistir a clases</td></tr>
-                <tr><td>Miércoles</td> <td>Parque</td> <td>Despejar la mente</td></tr>
-                <tr><td>Viernes</td> <td>Centro comercial</td> <td>Hacer compras o diligencias</td></tr>
-                <tr><td>Sábado</td> <td>Diferentes lugares</td> <td>Compartir con amigos</td></tr>
-            </tbody>
-        </table>
-    </ul>
-
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laboratorio Formulario</title>
-</head>
-
-<style>
-body {
-    font-family: 'Times New Roman', Times, serif;
-    background-color: #f4f4f4f4;
-    margin: 0px;
-    padding: 20px;
-}
-
-.contenedor{
-    background-color: white;
-    width: 680px;
-    margin: 0 auto;
-    padding: 20px;
-    border-radius: 16px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-.yo{
-    text-align: center;
-    color: rgb(208, 13, 13);
-}
-
-label{
-    display: block;
-    margin: 10px 0px 5px;
-    font-weight: bold;
-}
-
-input, textarea, select{
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 15px;
-    border: 1px dashed #ccc;
-    border-radius: 4px;
-}
-
-input[type="submit"]{
-    background-color: rgb(51, 14, 201);
-    color: white;
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-}
-</style>
-
-
-<body>
-    <div class="contenedor">
-
+    <!-- Formulario -->
+    <div class="contener">
         <h1 class="yo">Formulario de Contacto</h1>
         <form action="#">
             <label for="nombre">Nombre:</label>
             <input type="text" name="nombre_usuario" id="nombre" minlength="3" maxlength="30" required>
 
             <label for="correo">Correo:</label>
-            <input type="email" name="correo_usuario" id="correo">
+            <input type="email" name="correo_usuario" id="correo" required>
 
             <label for="telefono">Celular:</label>
-            <input type="tel" name="telefono" id="telefono">
+            <input type="tel" name="telefono" id="telefono" pattern="[0-9]{10}" placeholder="Ej: 3001234567">
 
-            <label for="mensage">Deja tu mensaje</label>
-            <textarea name="mensage" id="mensaje" rows="4"></textarea>
+            <label for="mensaje">Mensaje:</label>
+            <textarea name="mensaje" id="mensaje" rows="4"></textarea>
 
-            <label for="nacionalidad">Selecciona tu país</label>
+            <label for="nacionalidad">Selecciona tu país:</label>
             <select name="nacionalidad" id="nacionalidad">
                 <option value="" selected disabled>Selecciona tu país</option>
-                <option value="Co">Colombia</option>
-                <option value="Ve">Venezuela</option>
-                <option value="Me">México</option>
-                <option value="Ar">Argentina</option>
-                <option value="Es">España</option>
+                <option value="co">Colombia</option>
+                <option value="ve">Venezuela</option>
+                <option value="mx">México</option>
+                <option value="ar">Argentina</option>
+                <option value="es">España</option>
             </select>
 
-            <input type="submit" value="Enviar información">
+            <input type="submit" value="Enviar Información">
         </form>
     </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Mikell Sevilla</p>
+        <p>Estudiante de Mantenimiento de Redes de Telecomunicaciones</p>
+        <p><a href="#volver-inicio" class="volver">Volver al inicio</a></p>
+        
+    </footer>
+    
 </body>
 </html>
+
